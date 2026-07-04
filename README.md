@@ -42,59 +42,56 @@ outside_of_work:
 
 **Frontend**
 
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![RxJS](https://img.shields.io/badge/RxJS-B7178C?style=flat-square&logo=reactivex&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![RxJS](https://img.shields.io/badge/RxJS-B7178C?style=for-the-badge&logo=reactivex&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
 **Backend & APIs**
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-005571?style=flat-square)
-![gRPC](https://img.shields.io/badge/gRPC-244c5a?style=flat-square)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-005571?style=for-the-badge)
+![gRPC](https://img.shields.io/badge/gRPC-244c5a?style=for-the-badge)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 
 **Data, Analytics & Cloud**
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Apache Superset](https://img.shields.io/badge/Apache_Superset-20A6C9?style=flat-square)
-![Mixpanel](https://img.shields.io/badge/Mixpanel-7856FF?style=flat-square)
-![Datadog](https://img.shields.io/badge/Datadog-632CA6?style=flat-square&logo=datadog&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Apache Superset](https://img.shields.io/badge/Apache_Superset-20A6C9?style=for-the-badge)
+![Mixpanel](https://img.shields.io/badge/Mixpanel-7856FF?style=for-the-badge)
+![Datadog](https://img.shields.io/badge/Datadog-632CA6?style=for-the-badge&logo=datadog&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
 
 **Testing & Tools**
 
-![Karma](https://img.shields.io/badge/Karma-429A26?style=flat-square&logo=karma&logoColor=white)
-![Jasmine](https://img.shields.io/badge/Jasmine-8A4182?style=flat-square&logo=jasmine&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Retool](https://img.shields.io/badge/Retool-3D5AFE?style=flat-square)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman)
+![Karma](https://img.shields.io/badge/Karma-429A26?style=for-the-badge&logo=karma&logoColor=white)
+![Jasmine](https://img.shields.io/badge/Jasmine-8A4182?style=for-the-badge&logo=jasmine&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Retool](https://img.shields.io/badge/Retool-3D5AFE?style=for-the-badge)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman)
 
 </div>
 
 
 ## 🚀 Featured Projects
 
-**📈 Market Data on Demand** — *Angular • GraphQL • Node.js • Go*
-Financial market data platform delivering end-of-day data to users and exchanges, built from scratch with a scalable, modular architecture.
+- **Market Data on Demand** : *Angular • GraphQL • Node.js • Go*
+<br>Financial market data platform delivering end-of-day data to users and exchanges, built from scratch with a scalable, modular architecture.
 
-**🧰 gRPC Service Management Tool** — *Retool • gRPC*
-Internal tool that simplifies gRPC service requests across QA and Operations, cutting down manual coordination effort.
+- **gRPC Service Management Tool** : *Retool • gRPC*
+<br> Internal tool that simplifies gRPC service requests across QA and Operations, cutting down manual coordination effort.
 
-**🏢 Vendor Management System** — *Angular • Java • SQL*
-Manages vendor and client access to financial products, kept compatible across multiple Angular version upgrades.
+- **Vendor Management System** : *Angular • Java • SQL*
+<br>Manages vendor and client access to financial products, kept compatible across multiple Angular version upgrades.
 
-**📝 Agreement App** — *AngularJS 1.x • Java*
-Client-facing app for agreement submission and exchange authorization workflows, maintained on a legacy codebase.
-
-**📊 Analytics Dashboards** — *Apache Superset • Mixpanel • Datadog*
-Dashboards and monitoring integrations for tracking product usage and application health.
+- **Analytics Dashboards** : *Apache Superset • Mixpanel • Datadog*
+<br> Dashboards and monitoring integrations for tracking product usage and application health.
 
 
 ## 🌐 Connect With Me
