@@ -1,7 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=Kirandeep%20Kaur&fontSize=45&fontColor=ffffff&animation=fadeIn&desc=Frontend%20Software%20Engineer%20|%20Angular%20Developer&descAlignY=72"/>
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=Kirandeep%20Kaur&fontSize=45&fontColor=ffffff&animation=fadeIn&desc=Full%20Stack%20Developer&descAlignY=72"/>
 <br>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&duration=3500&pause=1200&color=00D9FF&center=true&vCenter=true&width=750&lines=+Building+Modern+Web+Applications;+Angular+%7C+TypeScript+%7C+JavaScript;+Internal+Business+Tools+%26+Automation;+Analytics+Platforms+%7C+Financial+Data;🌱+Always+Learning+Something+New)](https://git.io/typing-svg)
