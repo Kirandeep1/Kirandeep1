@@ -10,7 +10,7 @@
 
 
 
-I'm a **Frontend Software Engineer** with **5.5+ years of experience** building scalable web applications in the **financial data domain** - from customer-facing websites to internal business tools and analytics dashboards.
+I'm a **Full Stack Software Engineer** with **5.5+ years of experience** building scalable web applications in the **financial data domain** - from customer-facing websites to internal business tools and analytics dashboards.
 
 ## 👩‍💻 About Me
 
